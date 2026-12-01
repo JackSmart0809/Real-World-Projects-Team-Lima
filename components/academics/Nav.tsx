@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 export default function Nav (){
 
     return (
-        <header className={`bg-[#E2D0CF] min-h-[10vh]`}>
+        <header className={`bg-[#C9CBF6] min-h-[10vh]`}>
             <div className="flex max-w-7xl items-center justify-between px-8 py-8 mx-auto">
                 <img
                     src='https://interface-online.org.uk/wp-content/uploads/2022/09/logo.png?x65564'
