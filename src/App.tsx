@@ -1,6 +1,9 @@
 import { Routes, Route } from 'react-router-dom'
 import Login from './pages/Login.tsx'
 
+import Business from '../routes/Business.tsx'
+import Academics from '../routes/Academics.tsx'
+import Admin from '../routes/Admin.tsx'
 
 export default function App() {
 
@@ -8,13 +11,9 @@ export default function App() {
   return (
     <Routes>
         <Route path="/" element={<Login />} />
-        <Route path="/buisness" element={<Login />} />
-        <Route path="/buisness/support" element={<div> support </div>} />
-        <Route path="/buisness/:slug" element={<Login />} />
-        <Route path="/academics" element={<Login />} />
-        <Route path="/academics/support" element={<div> support </div>} />
-        <Route path="/academics/:slug" element={<Login />} />
-        <Route path="/admin" element={<Login />} />
+        <Route path="/business/*" element={<Business />} />
+        <Route path="/academics/*" element={<Academics />} />
+        <Route path="/admin/*" element={<Admin />} />
 
     </Routes>
   )
