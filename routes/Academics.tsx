@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 
 import AcademicsHome from '../src/pages/academics/home.tsx'
+import AcademicsCard from '../src/pages/academics/AcademicPage.tsx'
 
 import Nav from '../components/academics/Nav.tsx'
 import Footer from '../components/Footer.tsx'
@@ -12,7 +13,7 @@ export default function Academics() {
                 <Routes>
                     <Route path="/" element={<AcademicsHome/>} />
                     <Route path="/support" element={<h1> support </h1>} />
-                    <Route path="/:slug" element={<h1> card </h1>} />
+                    <Route path="/:slug" element={<AcademicsCard />} />
                 </Routes>
             <Footer />
         </>
