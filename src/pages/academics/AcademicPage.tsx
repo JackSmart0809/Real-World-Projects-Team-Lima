@@ -3,9 +3,9 @@ import CompanyInformation from "../../../components/academics/companyInformation
 
 export default function AcademicsCard() {
     return (
-        <>
+        <section className="bg-[#C9CBF6]">
             <CompanyHero/>
             <CompanyInformation/>
-        </>
+        </section>
     )
 }

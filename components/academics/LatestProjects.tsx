@@ -24,7 +24,7 @@ function LatestProjects() {
 
                         {Array.from({ length }, (_, i) => (
                             <li key={i}>
-                                <Link to="/academic/Inspectahire" className="flex h-full flex-col overflow-hidden rounded-3xl bg-white duration-200 hover:shadow-lg">
+                                <Link to="/academics/Inspectahire" className="flex h-full flex-col overflow-hidden rounded-3xl bg-white duration-200 hover:shadow-lg">
                                     <img src="https://interface-online.org.uk/wp-content/uploads/2026/09/Dr-Dayi-Zhang-Scottish-Knowledge-Exchange-Awards-2026-scaled.jpg" alt="Inspectahire project" width={400} height={300} loading="lazy" className="w-full object-cover" />
                                     <div className="flex flex-col gap-3 p-6">
                                         <span className="self-start rounded-full bg-[#E36A3F]/50 px-4 py-1 text-xs font-bold">Aberdeenshire</span>

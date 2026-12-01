@@ -13,23 +13,23 @@ export default function AllProjects() {
                         className="h-14 col-span-full min-w-full rounded-xl border-2 border-main bg-white pl-5 pr-14 text-lg placeholder:text-gray-600"
                     />
                     <select className="h-14 min-w-full appearance-none rounded-xl border-2 border-inset border-[#D9D9D9] bg-white pl-5 pr-12 text-lg">
-                        <option value="">All Categories</option>
+                        <option value="">Industry Sectors</option>
                     </select>
                     <select className="h-14 min-w-full appearance-none rounded-xl border-2 border-inset border-[#D9D9D9] bg-white pl-5 pr-12 text-lg">
-                    <option value="">All Locations</option>
+                    <option value="">Funding</option>
                     </select>
                     <select className="h-14 min-w-full appearance-none rounded-xl border-2 border-inset border-[#D9D9D9] bg-white pl-5 pr-12 text-lg">
-                    <option value="">All Statuses</option>
+                    <option value="">Partners</option>
                     </select>
                     <select className="h-14 min-w-full appearance-none rounded-xl border-2 border-inset border-[#D9D9D9] bg-white pl-5 pr-12 text-lg">
-                    <option value="">All Statuses</option>
+                    <option value="">Regions</option>
                     </select>
 
                 </div>
                 <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
                     {Array.from({ length }, (_, i) => (
                         <li key={i}>
-                            <Link to="/academic/Inspectahire" id="allProjects" className="flex h-full flex-col overflow-hidden rounded-3xl bg-white duration-200 hover:shadow-lg">
+                            <Link to="/academics/Inspectahire" id="allProjects" className="flex h-full flex-col overflow-hidden rounded-3xl bg-white duration-200 hover:shadow-lg">
                                 <img src="https://interface-online.org.uk/wp-content/uploads/2026/09/Dr-Dayi-Zhang-Scottish-Knowledge-Exchange-Awards-2026-scaled.jpg" alt="Inspectahire project" width={400} height={300} loading="lazy" className="w-full object-cover" />
                                 <div className="flex flex-col gap-3 p-6">
                                     <span className="self-start rounded-full bg-[#E36A3F]/50 px-4 py-1 text-xs font-bold">Aberdeenshire</span>
