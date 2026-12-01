@@ -1,7 +1,7 @@
 import { useSearchParams } from "react-router-dom";
 import Hero from "../../../components/academics/Hero.tsx";
-// import LatestProjects from "../../components/academics/LatestProjects.tsx";
-// import AllProjects from "../../components/academics/AllProjects.tsx";
+import LatestProjects from "../../../components/academics/LatestProjects.tsx";
+import AllProjects from "../../../components/academics/AllProjects.tsx";
 
 export default function AcademicsHome() {
     const [params] = useSearchParams();
@@ -11,8 +11,8 @@ export default function AcademicsHome() {
     return (
         <>
             <Hero name={name} />
-            {/*<LatestProjects/>*/}
-            {/*<AllProjects/>*/}
+            <LatestProjects/>
+            <AllProjects/>
         </>
     )
 }

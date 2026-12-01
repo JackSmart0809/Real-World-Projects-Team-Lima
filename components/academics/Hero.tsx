@@ -24,7 +24,7 @@ export default function Hero({ name }: HeroProps) {
                         Welcome {name},
                     </h1>
                     <p className="text-4xl font-bold">
-                        Discover the latest knowlege exchange oppertunites in your field.
+                        Discover the latest knowledge exchange opportunities in your field.
                     </p>
                 </div>
 

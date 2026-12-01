@@ -16,13 +16,13 @@ export default function Nav (){
 
                 <div className="flex items-end justify-between pl-4">
 
-                    <Link to="/" className="hidden md:block">
+                    <Link to="/academics" className="hidden md:block">
                         <div className="bg-[#8aa7a7]  w-24 h-12 overflow-hidden flex items-center justify-center font-bold mr-8  ">
                             Home
                         </div>
                     </Link>
 
-                    <Link to="/support" className="hidden md:block">
+                    <Link to="/academics/support" className="hidden md:block">
                         <div className="bg-[#8aa7a7] w-24 h-12 overflow-hidden flex items-center justify-center font-bold mr-8 ">
                             Support
                         </div>
